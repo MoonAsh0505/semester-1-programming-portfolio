@@ -6,7 +6,7 @@
 This repository contains my Semester 1 programming practice and lab tasks.
 ## Folder Guide
 - `Lab-Tasks/` — programming lab work
-- `Practice/` — extra practice programs
+- `Projects and Assignments/` — programming assignments and projects.
 ## Tools
 - Programming language: [C++ / Python / other]
 - Editor: [Microsoft Visual Studio]
